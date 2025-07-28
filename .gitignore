@@ -25,8 +25,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env.local
-.env
 .env*.local
 
 # vercel
@@ -38,9 +36,9 @@ next-env.d.ts
 
 # history & vscode
 /.history
-/.vscode/
 # yarn 
 yarn.lock
 
 #json server db
 db.json
+config.bat
